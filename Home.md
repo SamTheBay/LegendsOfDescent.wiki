@@ -1,11 +1,11 @@
-Windows Phone Link
+# **Windows Phone Link**
 
 https://www.microsoft.com/en-us/store/p/legends-of-descent/9wzdncrfhwwg 
 
-Windows Store Link
+**Windows Store Link**
 
 https://www.microsoft.com/en-us/store/p/legends-of-descent/9wzdncrdp9xw
 
-ACM Article
+**ACM Article**
 Legends of descent: analytics in an ad-supported windows phone game
 http://dl.acm.org/citation.cfm?id=2342482
